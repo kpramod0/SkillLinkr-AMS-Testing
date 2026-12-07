@@ -1,0 +1,118 @@
+{
+  "accounts": {
+    "2222@kiit.ac.in": {
+      "email": "2222@kiit.ac.in",
+      "role": "student",
+      "permanentPassword": "password123",
+      "must_change_password": false,
+      "full_name": "2222",
+      "first_name": "2222",
+      "last_name": "",
+      "department": "Computer Science",
+      "designation": "Student",
+      "onboarding_completed": true,
+      "account_origin": "self",
+      "faculty_verifications": []
+    },
+    "facc14444@kiit.ac.in": {
+      "email": "facc14444@kiit.ac.in",
+      "role": "faculty",
+      "tempPassword": "InitPassword@2026",
+      "must_change_password": true,
+      "full_name": "Dr. Ananya Rath",
+      "first_name": "Dr. Ananya",
+      "last_name": "Rath",
+      "department": "School of Computer Engineering",
+      "designation": "Associate Professor",
+      "onboarding_completed": false,
+      "account_origin": "ams",
+      "faculty_verifications": [
+        {
+          "status": "verified",
+          "review_reason": "Auto-verified (Added by AMS)"
+        }
+      ]
+    },
+    "faculty_test1@kiit.ac.in": {
+      "email": "faculty_test1@kiit.ac.in",
+      "role": "faculty",
+      "tempPassword": "InitPassword@2026",
+      "must_change_password": true,
+      "full_name": "Dr. Suresh Mohapatra",
+      "first_name": "Dr. Suresh",
+      "last_name": "Mohapatra",
+      "department": "Computer Science & Engineering",
+      "designation": "Professor & Senior Guide",
+      "onboarding_completed": false,
+      "account_origin": "ams",
+      "faculty_verifications": [
+        {
+          "status": "verified",
+          "review_reason": "Auto-verified (Added by AMS)"
+        }
+      ]
+    },
+    "student_test1@kiit.ac.in": {
+      "email": "student_test1@kiit.ac.in",
+      "role": "student",
+      "permanentPassword": "password123",
+      "must_change_password": false,
+      "full_name": "Pooja Patnaik",
+      "first_name": "Pooja",
+      "last_name": "Patnaik",
+      "department": "Computer Science & Engineering",
+      "designation": "Student",
+      "onboarding_completed": true,
+      "account_origin": "self",
+      "faculty_verifications": []
+    }
+  },
+  "profiles": {},
+  "knownAuthAccounts": [
+    "2222@kiit.ac.in",
+    "student_test1@kiit.ac.in",
+    "admin@kiit.ac.in",
+    "admin@skilllinkr.com",
+    "admin@kiit.local"
+  ],
+  "ams": {
+    "cycles": [
+      {
+        "id": "cycle-kiit-2026-f",
+        "institution_id": "univ-kiit-001",
+        "name": "Fall 2026 Capstone & Major Projects",
+        "status": "active",
+        "academic_module": "Major Project",
+        "academic_period": "Fall 2026",
+        "start_date": "2026-08-01",
+        "end_date": "2026-12-15",
+        "owner_admin_id": "admin-super-003",
+        "created_by_admin_id": "admin-super-003",
+        "created_by_admin_email": "admin@kiit.ac.in",
+        "participation_mode": "TEAM",
+        "min_team_size": 2,
+        "max_team_size": 4,
+        "isReadOnly": false,
+        "created_at": "2026-12-07T16:45:41.158Z"
+      },
+      {
+        "id": "cycle-kiit-2026-s",
+        "institution_id": "univ-kiit-001",
+        "name": "Spring 2026 Mini-Projects & Research",
+        "status": "active",
+        "academic_module": "Minor Project",
+        "academic_period": "Spring 2026",
+        "start_date": "2026-01-10",
+        "end_date": "2026-05-20",
+        "owner_admin_id": "admin-super-003",
+        "created_by_admin_id": "admin-super-003",
+        "created_by_admin_email": "admin@kiit.ac.in",
+        "participation_mode": "INDIVIDUAL_OR_TEAM",
+        "min_team_size": 1,
+        "max_team_size": 3,
+        "isReadOnly": false,
+        "created_at": "2026-12-07T16:45:41.158Z"
+      }
+    ]
+  }
+}
